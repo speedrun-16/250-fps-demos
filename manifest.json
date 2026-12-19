@@ -1,7 +1,7 @@
 {
   "category": 4,
   "categoryName": "250 FPS",
-  "updatedAt": "2026-11-16T18:00:07.946Z",
+  "updatedAt": "2026-12-19T12:00:13.535Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -352,9 +352,9 @@
       "manifest": "maps/speedrun_easy_v1/manifest.json"
     },
     "speedrun_r3x_final": {
-      "n": 2,
-      "best": 12104,
-      "at": "2025-10-26T01:56:26Z",
+      "n": 3,
+      "best": 11680,
+      "at": "2026-12-19T10:04:34.000Z",
       "manifest": "maps/speedrun_r3x_final/manifest.json"
     },
     "speedrun_ramp-master_ex": {

@@ -7,8 +7,8 @@ Personal best demo archive for the 250 FPS category.
 | Metric | Value |
 | :-- | --: |
 | Maps | 72 |
-| Archived PBs | 106 |
-| Latest Update | 2026-11-16 |
+| Archived PBs | 107 |
+| Latest Update | 2026-12-19 |
 
 ## Structure
 
