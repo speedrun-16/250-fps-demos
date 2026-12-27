@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_stref_amazon",
+  "updatedAt": "2026-12-27T12:00:00.061Z",
+  "runs": [
+    {
+      "uid": "K4B86ZM4P",
+      "rid": 102249,
+      "hash": "de6f8d2e73feab3459b6f6a2be4b45b6abb0256c946a32bb9fd42a056ede5296",
+      "t": 16846,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-27T10:45:00.000Z",
+      "zip": "00016846_STEAM_0_1_87291981_20261227-104500.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_stref_amazon-20261227-#K4B86ZM4P.dem",
+          "off": 75,
+          "size": 196984
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_stref_amazon-20261227-#K4B86ZM4P.analysis.json",
+          "off": 197144,
+          "size": 25637
+        },
+        {
+          "type": "replay",
+          "name": "102249.replay.xz",
+          "off": 222827,
+          "size": 66972
+        }
+      ]
+    }
+  ]
+}
