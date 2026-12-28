@@ -1,7 +1,7 @@
 {
   "category": 4,
   "categoryName": "250 FPS",
-  "updatedAt": "2026-12-27T12:00:00.604Z",
+  "updatedAt": "2026-12-28T00:00:00.347Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -110,6 +110,12 @@
       "best": 29022,
       "at": "2026-05-10T11:05:52Z",
       "manifest": "maps/speedrun_evidenz/manifest.json"
+    },
+    "speedrun_vantara2": {
+      "n": 1,
+      "best": 40722,
+      "at": "2026-12-27T19:25:01.000Z",
+      "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "speedrun_grasz_final": {
       "n": 2,

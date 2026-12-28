@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_vantara2",
+  "updatedAt": "2026-12-28T00:00:00.347Z",
+  "runs": [
+    {
+      "uid": "RPUSL2P27",
+      "rid": 102428,
+      "hash": "4961a8c9418d725848dcf181e13192d18f4a92310456bc0563c675ec244d713f",
+      "t": 40722,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-27T19:25:01.000Z",
+      "zip": "00040722_STEAM_0_1_87291981_20261227-192501.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_vantara2-20261227-#RPUSL2P27.dem",
+          "off": 71,
+          "size": 390223
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_vantara2-20261227-#RPUSL2P27.analysis.json",
+          "off": 390375,
+          "size": 52724
+        },
+        {
+          "type": "replay",
+          "name": "102428.replay.xz",
+          "off": 443145,
+          "size": 154932
+        }
+      ]
+    }
+  ]
+}
