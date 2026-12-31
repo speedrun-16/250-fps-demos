@@ -1,7 +1,7 @@
 {
   "category": 4,
   "categoryName": "250 FPS",
-  "updatedAt": "2026-12-29T00:00:00.335Z",
+  "updatedAt": "2026-12-31T00:00:00.091Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -298,9 +298,9 @@
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_stref_amazon": {
-      "n": 1,
+      "n": 2,
       "best": 16846,
-      "at": "2026-12-27T10:45:00.000Z",
+      "at": "2026-12-30T20:36:42.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "speedrun_utug2": {
