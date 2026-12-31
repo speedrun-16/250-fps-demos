@@ -1,7 +1,7 @@
 {
   "category": 4,
   "categoryName": "250 FPS",
-  "updatedAt": "2026-12-31T00:00:00.091Z",
+  "updatedAt": "2026-12-31T06:00:00.047Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -190,9 +190,9 @@
       "manifest": "maps/speedrun_celerior_beta1/manifest.json"
     },
     "speedrun_1000fps_battle": {
-      "n": 10,
+      "n": 11,
       "best": 8286,
-      "at": "2026-07-20T23:16:48.000Z",
+      "at": "2026-12-31T01:13:59.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
     },
     "deathrun_greenworld_v1": {
