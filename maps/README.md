@@ -6,9 +6,9 @@ Map-level archive directory for the 250 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 75 |
-| Archived PBs | 112 |
-| Latest Update | 2026-12-31 |
+| Maps | 76 |
+| Archived PBs | 113 |
+| Latest Update | 2027-01-02 |
 
 ## Structure
 

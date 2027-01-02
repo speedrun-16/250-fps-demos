@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_azura",
+  "updatedAt": "2027-01-02T12:00:00.152Z",
+  "runs": [
+    {
+      "uid": "UV57ZU51K",
+      "rid": 103788,
+      "hash": "a0e9bfc99177d18253f1da48327c6e4c09cfbca7127592d2e89a2fddd3aaa0e6",
+      "t": 36235,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2027-01-02T11:59:14.000Z",
+      "zip": "00036235_STEAM_0_1_87291981_20270102-115914.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_azura-20270102-#UV57ZU51K.dem",
+          "off": 68,
+          "size": 346424
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_azura-20270102-#UV57ZU51K.analysis.json",
+          "off": 346570,
+          "size": 53489
+        },
+        {
+          "type": "replay",
+          "name": "103788.replay.xz",
+          "off": 400105,
+          "size": 138740
+        }
+      ]
+    }
+  ]
+}

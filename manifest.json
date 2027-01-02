@@ -1,7 +1,7 @@
 {
   "category": 4,
   "categoryName": "250 FPS",
-  "updatedAt": "2026-12-31T06:00:00.047Z",
+  "updatedAt": "2027-01-02T12:00:00.152Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -350,6 +350,12 @@
       "best": 23538,
       "at": "2026-05-31T14:44:20Z",
       "manifest": "maps/speedrun_aurea/manifest.json"
+    },
+    "speedrun_azura": {
+      "n": 1,
+      "best": 36235,
+      "at": "2027-01-02T11:59:14.000Z",
+      "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_lewc": {
       "n": 1,
